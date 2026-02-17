@@ -1,0 +1,4 @@
+{"transaction_id": 101, "client_id": 1, "amount": 2500, "type": "purchase"}
+{"transaction_id": 102, "client_id": 1, "amount": 500, "type": "purchase"}
+{"transaction_id": 103, "client_id": 2, "amount": 7000, "type": "purchase"}
+{"transaction_id": 104, "client_id": 3, "amount": 300, "type": "refund"}
